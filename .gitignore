@@ -1,0 +1,23 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# SQL backups
+*.sql.bak
+*.sql~
+
+# Temp files
+*.tmp
+*.temp
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
